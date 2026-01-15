@@ -1,0 +1,13 @@
+# Web Framework & Server
+fastapi[standard]
+uvicorn
+
+# Machine Learning & Data
+scikit-learn
+pandas
+numpy
+joblib
+
+# Data Validation
+pydantic
+
