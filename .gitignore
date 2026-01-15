@@ -1,0 +1,21 @@
+# Virtual Environments
+BMSvenv/
+venv/
+.venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large ML Files (Ignore content, keep folder)
+data/*.csv
+models/*.joblib
+models/*.pkl
+
+# Environment Variables
+.env
+
+# VS Code Settings
+.vscode/
