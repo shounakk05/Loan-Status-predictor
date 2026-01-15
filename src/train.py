@@ -8,14 +8,14 @@ from sklearn.svm import SVC
 import joblib
 
 # Load dataset
-data = pd.read_csv('data/loan_data.csv')
+data = pd.read_csv('data/Loan_prediction.csv')
 
 # Mapping labels
-data['Loan_status'] = data['Loan_status'].map({'Y': 1, 'N': 0})
+data['Loan_Status'] = data['Loan_Status'].map({'Y': 1, 'N': 0})
 
 # Splitting features and label
-X = data.drop('Loan_status', axis = 1)
-y = data['Loan_status']
+X = data.drop('Loan_Status', axis = 1)
+y = data['Loan_Status']
 
 # Column types distribution
 num_cols = X.select_dtypes(include=['int64', 'float64']).columns
